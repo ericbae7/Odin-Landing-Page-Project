@@ -1,0 +1,43 @@
+*, *::before, *::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+    font-family: "Roboto", sans-serif;
+
+}
+.footer, .hero, .footer{
+    background-color: #1F2937;
+    padding-left:180px;
+    padding-right:180px;
+
+}
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    padding-top:20px;
+    padding-bottom:20px;
+
+}
+.header-logo{
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+a{
+    font-size: 18px;
+    color: #E5E7EB;
+    list-style: none;
+}
+
+ul{
+    display:flex;
+    justify-content: space-evenly;
+    list-style: none;
+    padding:0;
+    margin:0;
+    gap:20px;
+}
