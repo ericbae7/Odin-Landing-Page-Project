@@ -6,16 +6,16 @@
 
 body{
     font-family: "Roboto", sans-serif;
-
+    
 }
-.footer, .hero, .footer{
+.header, .hero, .footer{
     background-color: #1F2937;
     padding-left:180px;
     padding-right:180px;
 
 }
 
-.footer{
+.header{
     display: flex;
     justify-content: space-between;
     padding-top:20px;
@@ -55,6 +55,7 @@ ul{
     display:flex;
     padding-top:100px;
     padding-bottom:100px;
+    justify-content: space-between;
 
 }
 .hero-container{
@@ -67,7 +68,7 @@ ul{
 .image{
     background-color:grey;
     width:100%;
-    border-radius: 8px;
+    max-width:500px;
 }
 
 .button{
@@ -78,4 +79,91 @@ ul{
     border-radius:8px;
     color: #F9FAF8;
 
+}
+
+.info-heading{
+    font-size:36px;
+    color:#1F2937;
+    font-weight: 900;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    padding:50px;
+}
+
+.info-container{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    padding-bottom:100px;
+   
+}
+
+.info-item{
+    display:flex;
+    align-items:center;
+    flex-direction: column;
+    width: 400px;
+    a{
+        padding-top:16px;
+        color:#1F2937;
+        width:100%;
+        max-width:200px;
+    }
+
+
+}
+
+.quote-section{
+    background-color: #E5E7EB;
+
+}
+
+
+.quote-section{
+    background-color: #E5E7EB;
+    padding:100px;
+}
+.quote{
+    font-size:36px;
+    color:#1F2937;
+    font-weight:300;
+    font-style: italic;
+}
+.person-quote{
+    display:flex;
+    justify-content:flex-end;
+    font-weight:900;
+    font-size:20px;
+}
+
+.call-to-action{
+    display:flex;
+    justify-content: center;
+    background-color: #3882F6;
+    margin:70px;
+    padding:25px;
+    border-radius:8px;
+}
+
+.call-to-action-logo{
+    font-size:30px;
+    font-weight:900;
+    color: #F9FAF8;
+
+}
+
+.call-container{
+    display:flex;
+    flex-direction:column;
+}
+
+
+.footer{
+    padding:30px;
+    color:#E5E7EB;
+    font-size:16px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
 }
